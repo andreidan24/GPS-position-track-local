@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <title>DCS PROJECT</title>
+    <script type="text/javascript" src="/js/jquery-3.2.1.min.js"></script>
+    <script src="https://maps.googleapis.com/maps/api/js"></script>
+    <style>
+        #map {
+        width: 500px;
+        height: 400px;
+        }
+        #list {
+        width: 480px;
+        padding-top:20px;
+            padding-bottom:20px;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <h3 style="margin-top:0px; padding-top:10px; padding-bottom:10px; border: 1px solid gray; border-radius:5px; background-color:lightgray;"><a href="/admin">Map overview</a></h3>
+        <table>
+            <tr>
+                <td>
+                    <div id="list" style="border:1px solid gray; border-radius:5px; padding-left:20px; "><span style="margin-left:20px; margin-top:20px;"><b>Users</b></span>
+                        <span id="emptySpace" style="padding-left:20px;"></span>
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <div id="map"  style="border:1px solid gray; border-radius:5px; "><span style="margin-left:20px; margin-top:20px;"><b>Google map</b> -- Select a user</span></div>
+                </td>
+            </tr>
+        </table>
+    </center>
+    <script src="/js/list.js"></script>
+</body>
+</html>
